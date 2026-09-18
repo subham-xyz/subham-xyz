@@ -11,7 +11,7 @@ I'm also working on **Python projects** and **Unity games using C#**, with a few
 ### Tools & Technologies
 
 **Languages:**  
-C · C++ · C# · Python · JavaScript · HTML · CSS
+C++ · C# · Python · HTML · CSS
 
 **Development:**  
 React Native · Git · GitHub
