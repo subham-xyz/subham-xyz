@@ -4,9 +4,7 @@ I'm **Subham Mahapatra**, a **First-Year BTech CSE student** interested in softw
 
 ### What I'm currently building
 
-I'm currently working on a **Minimal Habit Tracker** and several other web development projects.
-
-I'm also working on **Python projects** and **Unity games using C#**, with a few more projects in development.
+I'm currently on **Python projects** and **Unity games using C#**, with a few more projects in development.
 
 ### Tools & Technologies
 
