@@ -1,28 +1,15 @@
-# Hey there!👋
+# ni hao 🥢
 
-I'm **Subham Mahapatra**, a **First-Year BTech CSE student** interested in software, web development, and game development.
+- fluent in `generic shi`
+- professional bug creator
+- turning caffeine into questionable commits
+- my code has character development
+- occasionally knows what he's doing
 
-### What I'm currently building
+**i can code better than llms.**
 
-I'm currently on **Python projects** and **Unity games using C#**, with a few more projects in development.
+*they hallucinate. i just make things worse manually.*
 
-### Tools & Technologies
+### connect
 
-**Languages:**  
-C++ · C# · Python · HTML · CSS
-
-**Development:**  
-React Native · Git · GitHub
-
-**Planning & Design:**  
-Notion · Figma · Excalidraw · Trello
-
-### Currently Learning
-
-- Web development
-- Game development
-- Building and shipping projects
-
-### Connect
-
-[LinkedIn](https://www.linkedin.com/in/subham-mahapatra-561237368/) · [X](https://x.com/subham_xyz)
+[linkedin](https://www.linkedin.com/in/subham-mahapatra-561237368/) · [x](https://x.com/subham_xyz)
