@@ -1,4 +1,4 @@
-# ni hao 🥢
+# ni hao 
 
 - fluent in `generic shi`
 - professional bug creator
