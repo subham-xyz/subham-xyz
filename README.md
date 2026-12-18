@@ -1,15 +1,14 @@
-# ni hao 
+# ni hao
 
-- fluent in `generic shi`
-- professional bug creator
-- turning caffeine into questionable commits
-- my code has character development
-- occasionally knows what he's doing
+*you caught me at a very chinese time of my life.*
+
+- curious about everything, learning as i go
+- professional rabbit-hole explorer
+- available 24/7, sleep is an optional dependency
+- if code runs, it was always part of the plan.
 
 **i can code better than llms.**
 
-*they hallucinate. i just make things worse manually.*
-
 ### connect
 
-[linkedin](https://www.linkedin.com/in/subham-mahapatra-561237368/) · [x](https://x.com/subham_xyz)
+[LinkedIn](https://www.linkedin.com/in/subham-mahapatra-561237368/) · [X](https://x.com/subham_xyz)
